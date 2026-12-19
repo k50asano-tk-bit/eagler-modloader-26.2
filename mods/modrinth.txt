@@ -6,7 +6,6 @@ morechathistory
 ukus-armor-hud
 crosshair-addons-public
 statuseffecttimer
-shield-statuses
 totemcounter
 zoom-simple
 playerhealthindicatorplus
