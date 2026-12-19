@@ -8,7 +8,7 @@ crosshair-addons-public
 statuseffecttimer
 shield-statuses
 totemcounter
-zoomify
+zoom-simple
 playerhealthindicatorplus
 combat-hitboxes
 complete-shield-fixes
